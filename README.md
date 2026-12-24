@@ -36,6 +36,16 @@ AAAlienOrbit 是一款为 Windows 设计的轻量级 Bilibili 桌面播放组件
   <img src="assets/playlist.png" width="40%">
 </p>
 
+## 🌸 Add-ons · 补充包
+
+### [AAAlienBloom](https://github.com/ADLXZ/AAAlienBloom)
+
+给你的小外星人别上一朵花，解锁翻译功能。
+
+An optional translation add-on for AAAlienOrbit.
+
+[🌸 Get AAAlienBloom](https://github.com/ADLXZ/AAAlienBloom)
+
 ## ✨ 功能特色
 
 - **桌面悬浮** — 无边框透明窗口，可以自由拖动。
